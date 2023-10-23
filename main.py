@@ -4,6 +4,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
 import pickle
 
+import utils.transport
+import utils.session
 # Reading the dataset
 heart = pd.read_csv('heart_failure_clinical_records_dataset.csv')
 
